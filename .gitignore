@@ -1,0 +1,14 @@
+# Ignore compiled files
+/build/
+/dist/
+*.class
+
+# NetBeans private config
+/nbproject/private/
+
+# VS Code settings
+.vscode/
+
+# OS files
+*.DS_Store
+*.log
